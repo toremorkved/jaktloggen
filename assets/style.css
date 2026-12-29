@@ -1,0 +1,27 @@
+:root{--g:#2f5d3a;--g2:#8fc79a;--bg:#f6f3ea;--fg:#1c1c1e;--card:#fff;--mut:#5f6b62}
+@media(prefers-color-scheme:dark){:root{--bg:#141a16;--fg:#f2f2f7;--card:#1d2620;--mut:#a3b3a7;--g:#8fc79a}}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 -apple-system,system-ui,sans-serif;background:var(--bg);color:var(--fg)}
+a{color:var(--g)}
+.top{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:.5rem;max-width:64rem;margin:0 auto;padding:1rem 1.25rem}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:700;font-size:1.15rem;text-decoration:none;color:var(--fg)}
+.brand img{width:32px;height:32px;border-radius:8px}
+.top nav a{margin-left:1.1rem;text-decoration:none;color:var(--mut)}.top nav a:hover{color:var(--g)}
+main{max-width:64rem;margin:0 auto;padding:0 1.25rem}
+.doc{max-width:44rem}.doc h1{color:var(--g)}.doc h2{margin-top:2.5rem}.doc h3{margin-top:1.5rem}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;padding:2rem 0 3rem}
+.hero h1{font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.1;margin:.2rem 0 1rem;color:var(--g)}
+.hero p{font-size:1.15rem;color:var(--mut);max-width:30rem}
+.icon{width:88px;height:88px;border-radius:20px;box-shadow:0 6px 20px #0003}
+.btn{display:inline-block;background:var(--g);color:#fff;padding:.8rem 1.5rem;border-radius:999px;text-decoration:none;font-weight:600;margin:.5rem .5rem 0 0}
+@media(prefers-color-scheme:dark){.btn{color:#10201500;color:#102015}}
+.btn.alt{background:transparent;color:var(--g);border:2px solid var(--g)}
+.phone{width:100%;max-width:300px;border-radius:28px;box-shadow:0 12px 40px #0004;display:block;margin:0 auto}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(15rem,1fr));gap:1rem;margin:1rem 0 3rem}
+.card{background:var(--card);border-radius:16px;padding:1.2rem 1.3rem;box-shadow:0 1px 4px #0001}
+.card h3{margin:0 0 .3rem;color:var(--g)}.card p{margin:0;color:var(--mut)}
+.shots{display:flex;gap:1rem;overflow-x:auto;padding:.5rem 0 2rem;scroll-snap-type:x mandatory}
+.shots img{height:30rem;border-radius:22px;box-shadow:0 8px 28px #0003;scroll-snap-align:start}
+details{background:var(--card);border-radius:12px;padding:.9rem 1.2rem;margin:.6rem 0}summary{cursor:pointer;font-weight:600}
+footer{text-align:center;color:var(--mut);padding:2rem 1rem;font-size:.9rem}
+@media(max-width:700px){.hero{grid-template-columns:1fr}.shots img{height:24rem}}
